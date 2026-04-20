@@ -1,0 +1,5 @@
+有前提需要安装python、powershell（版本7+）以及相应的python依赖包
+1. 更改的copilot-instructions.md，将压缩有包中的copilot-instructions.md复制到自己的copilot-instructions.md顶部
+2. context-management放在skills目录下
+3. docs放在.github目录下
+4. .github/docs/superpowers/context/projecct-context.md中更改自己数据库中的配置
